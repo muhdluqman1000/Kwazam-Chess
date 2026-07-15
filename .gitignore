@@ -1,0 +1,11 @@
+# Java compiled files
+*.class
+out/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
