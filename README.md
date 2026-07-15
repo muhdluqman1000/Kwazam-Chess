@@ -1,14 +1,14 @@
 # Kwazam Chess
 
-A Java desktop application that implements **Kwazam Chess**, a custom chess-inspired strategy game, developed using **Object-Oriented Programming (OOP)** principles and the **Model-View-Controller (MVC)** architecture.
+A Java desktop application that implements Kwazam Chess, a custom chess-inspired strategy game, developed using **Object-Oriented Programming (OOP)** principles and the Model-View-Controller (MVC) architecture.
 
-This project was developed as part of the **Object-Oriented Analysis and Design (OOAD)** course at Multimedia University (MMU). The application features a graphical user interface built with Java Swing, unique movement rules for different chess pieces, save/load functionality, and a modular design following software engineering best practices.
+The application features a graphical user interface built with Java Swing, unique movement rules for different chess pieces, save/load functionality, and a modular design following software engineering best practices.
 
 ---
 
 ## Project Overview
 
-Kwazam Chess is played on a **5 × 8 chessboard** and introduces five unique chess pieces:
+Kwazam Chess is played on a 5 × 8 chessboard and introduces five unique chess pieces:
 
 - Ram
 - Sau
@@ -42,7 +42,7 @@ The application was designed with maintainability and extensibility in mind by s
 
 # Software Architecture
 
-The application follows the **Model-View-Controller (MVC)** design pattern.
+The application follows the Model-View-Controller (MVC) design pattern.
 
 ### Model
 Responsible for:
@@ -73,7 +73,7 @@ Responsible for:
 
 ---
 
-# 💻 Technologies Used
+# Technologies Used
 
 ## Programming Language
 
@@ -110,7 +110,7 @@ javac -version
 
 # Compile the Project
 
-Open Command Prompt inside the **src** folder.
+Open Command Prompt inside the src folder.
 
 Compile:
 
